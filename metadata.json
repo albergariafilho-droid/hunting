@@ -1,0 +1,8 @@
+{
+  "name": "Hunting RH",
+  "description": "Site profissional focado em Hunting RH, o hunting ajuda a localizar profissionais com o perfil ideal para as vagas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
